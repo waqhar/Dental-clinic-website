@@ -1,0 +1,788 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="BrightSmile Dental Clinic – Professional dental care including teeth cleaning, implants, cosmetic dentistry, and orthodontics. Book your appointment today." />
+  <meta name="keywords" content="dental clinic, dentist, teeth cleaning, dental implants, cosmetic dentistry, root canal, teeth whitening, orthodontics" />
+  <meta name="author" content="BrightSmile Dental Clinic" />
+  <title>BrightSmile Dental Clinic | Premium Dental Care</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== PRELOADER ===== -->
+  <div id="preloader">
+    <div class="preloader-inner">
+      <div class="preloader-tooth">🦷</div>
+      <p>BrightSmile</p>
+    </div>
+  </div>
+
+  <!-- ===== NAVIGATION ===== -->
+  <header id="navbar">
+    <nav class="nav-container">
+      <!-- Logo -->
+      <a href="#home" class="nav-logo">
+        <span class="logo-icon">🦷</span>
+        <span class="logo-text">Bright<span class="logo-accent">Smile</span></span>
+      </a>
+
+      <!-- Desktop Navigation Links -->
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#services" class="nav-link">Services</a></li>
+        <li><a href="#why-us" class="nav-link">Why Us</a></li>
+        <li><a href="#team" class="nav-link">Doctors</a></li>
+        <li><a href="#testimonials" class="nav-link">Reviews</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <!-- CTA Button -->
+      <a href="#appointment" class="nav-cta">Book Appointment</a>
+
+      <!-- Hamburger Menu -->
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation" aria-expanded="false">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+    </nav>
+  </header>
+
+  <!-- ===== HERO SECTION ===== -->
+  <section id="home" class="hero">
+    <div class="hero-overlay"></div>
+    <img src="hero-bg.png" alt="Modern Dental Clinic Interior" class="hero-bg-img" />
+
+    <div class="hero-content">
+      <div class="hero-badge">
+        <i class="fas fa-shield-halved"></i>
+        Trusted by 10,000+ Patients
+      </div>
+      <h1 class="hero-title">
+        Your Perfect Smile<br />
+        <span class="hero-title-accent">Starts Here</span>
+      </h1>
+      <p class="hero-description">
+        Experience world-class dental care with compassion and cutting-edge technology.
+        We transform smiles and improve lives — one patient at a time.
+      </p>
+      <div class="hero-buttons">
+        <a href="#appointment" class="btn btn-primary">
+          <i class="fas fa-calendar-check"></i>
+          Book Appointment
+        </a>
+        <a href="#contact" class="btn btn-secondary">
+          <i class="fas fa-phone"></i>
+          Contact Us
+        </a>
+      </div>
+
+      <!-- Stats Bar -->
+      <div class="hero-stats">
+        <div class="hero-stat">
+          <span class="stat-number" data-target="15">0</span><span>+</span>
+          <span class="stat-label">Years Experience</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="hero-stat">
+          <span class="stat-number" data-target="10000">0</span><span>+</span>
+          <span class="stat-label">Happy Patients</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="hero-stat">
+          <span class="stat-number" data-target="25">0</span><span>+</span>
+          <span class="stat-label">Dental Services</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="hero-stat">
+          <span class="stat-number" data-target="98">0</span><span>%</span>
+          <span class="stat-label">Satisfaction Rate</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT SECTION ===== -->
+  <section id="about" class="section about">
+    <div class="container">
+      <div class="about-grid">
+        <!-- Image Column -->
+        <div class="about-image-col" data-animate="fade-right">
+          <div class="about-image-wrapper">
+            <img src="about-doctor.png" alt="Lead Dentist Dr. Sarah Mitchell" class="about-img" />
+            <div class="about-experience-badge">
+              <span class="exp-years">15+</span>
+              <span class="exp-text">Years of<br/>Excellence</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Content Column -->
+        <div class="about-content-col" data-animate="fade-left">
+          <div class="section-tag">About Our Clinic</div>
+          <h2 class="section-title">Caring for Your Smile with <span class="text-accent">Expert Precision</span></h2>
+          <p class="about-text">
+            Founded in 2009, BrightSmile Dental Clinic has been at the forefront of delivering exceptional dental healthcare. Our team of highly qualified dentists combines advanced technology with a gentle, patient-first approach.
+          </p>
+          <p class="about-text">
+            We believe everyone deserves a healthy, beautiful smile. Whether you need a routine check-up or a complete smile makeover, we are here to guide you every step of the way with transparency and care.
+          </p>
+
+          <!-- Mission Cards -->
+          <div class="about-pillars">
+            <div class="pillar-card">
+              <div class="pillar-icon"><i class="fas fa-heart-pulse"></i></div>
+              <div>
+                <h4>Our Mission</h4>
+                <p>To provide compassionate, high-quality dental care that enhances your health and confidence.</p>
+              </div>
+            </div>
+            <div class="pillar-card">
+              <div class="pillar-icon"><i class="fas fa-eye"></i></div>
+              <div>
+                <h4>Our Vision</h4>
+                <p>A world where everyone has access to premium dental care in a comfortable, welcoming environment.</p>
+              </div>
+            </div>
+          </div>
+
+          <a href="#appointment" class="btn btn-primary" style="margin-top: 1.5rem;">
+            <i class="fas fa-calendar-plus"></i> Schedule a Visit
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SERVICES SECTION ===== -->
+  <section id="services" class="section services">
+    <div class="container">
+      <div class="section-header" data-animate="fade-up">
+        <div class="section-tag">What We Offer</div>
+        <h2 class="section-title">Our <span class="text-accent">Dental Services</span></h2>
+        <p class="section-subtitle">Comprehensive dental care tailored to your needs — from prevention to perfection.</p>
+      </div>
+
+      <div class="services-grid">
+        <!-- Service Card 1 -->
+        <div class="service-card" data-animate="fade-up" data-delay="0">
+          <div class="service-icon-wrap" style="--icon-color: #2196f3;">
+            <i class="fas fa-tooth"></i>
+          </div>
+          <h3>Teeth Cleaning</h3>
+          <p>Professional cleaning removes plaque and tartar build-up, keeping your gums healthy and your smile bright.</p>
+          <a href="#appointment" class="service-link">Book Now <i class="fas fa-arrow-right"></i></a>
+        </div>
+
+        <!-- Service Card 2 -->
+        <div class="service-card" data-animate="fade-up" data-delay="100">
+          <div class="service-icon-wrap" style="--icon-color: #00bcd4;">
+            <i class="fas fa-shield-halved"></i>
+          </div>
+          <h3>Dental Implants</h3>
+          <p>Permanent, natural-looking tooth replacement solutions that restore your smile's function and aesthetics.</p>
+          <a href="#appointment" class="service-link">Book Now <i class="fas fa-arrow-right"></i></a>
+        </div>
+
+        <!-- Service Card 3 -->
+        <div class="service-card" data-animate="fade-up" data-delay="200">
+          <div class="service-icon-wrap" style="--icon-color: #4caf50;">
+            <i class="fas fa-star"></i>
+          </div>
+          <h3>Cosmetic Dentistry</h3>
+          <p>Veneers, bonding, and smile makeovers designed to give you the confident, dazzling smile you deserve.</p>
+          <a href="#appointment" class="service-link">Book Now <i class="fas fa-arrow-right"></i></a>
+        </div>
+
+        <!-- Service Card 4 -->
+        <div class="service-card" data-animate="fade-up" data-delay="300">
+          <div class="service-icon-wrap" style="--icon-color: #ff5722;">
+            <i class="fas fa-syringe"></i>
+          </div>
+          <h3>Root Canal Treatment</h3>
+          <p>Painless, precision root canal procedures to save infected teeth and eliminate severe dental pain effectively.</p>
+          <a href="#appointment" class="service-link">Book Now <i class="fas fa-arrow-right"></i></a>
+        </div>
+
+        <!-- Service Card 5 -->
+        <div class="service-card" data-animate="fade-up" data-delay="400">
+          <div class="service-icon-wrap" style="--icon-color: #9c27b0;">
+            <i class="fas fa-sun"></i>
+          </div>
+          <h3>Teeth Whitening</h3>
+          <p>Advanced whitening treatments that brighten your smile by several shades in just one comfortable session.</p>
+          <a href="#appointment" class="service-link">Book Now <i class="fas fa-arrow-right"></i></a>
+        </div>
+
+        <!-- Service Card 6 -->
+        <div class="service-card" data-animate="fade-up" data-delay="500">
+          <div class="service-icon-wrap" style="--icon-color: #ff9800;">
+            <i class="fas fa-teeth"></i>
+          </div>
+          <h3>Orthodontics</h3>
+          <p>Traditional braces and modern clear aligner solutions to straighten your teeth for a perfectly aligned smile.</p>
+          <a href="#appointment" class="service-link">Book Now <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== WHY CHOOSE US ===== -->
+  <section id="why-us" class="section why-us">
+    <div class="container">
+      <div class="why-grid">
+        <!-- Left: Content -->
+        <div class="why-content" data-animate="fade-right">
+          <div class="section-tag">Why BrightSmile</div>
+          <h2 class="section-title">Why Patients <span class="text-accent">Choose Us</span></h2>
+          <p class="section-subtitle" style="text-align:left; margin: 0 0 2rem;">
+            We combine clinical expertise with genuine care to deliver an experience that goes far beyond dentistry.
+          </p>
+
+          <div class="why-features">
+            <div class="why-feature" data-animate="fade-up" data-delay="0">
+              <div class="why-icon"><i class="fas fa-user-doctor"></i></div>
+              <div class="why-text">
+                <h4>Experienced Dentists</h4>
+                <p>Our team includes board-certified specialists with 10–20 years of clinical experience.</p>
+              </div>
+            </div>
+            <div class="why-feature" data-animate="fade-up" data-delay="100">
+              <div class="why-icon"><i class="fas fa-microscope"></i></div>
+              <div class="why-text">
+                <h4>Advanced Technology</h4>
+                <p>We use 3D imaging, laser dentistry, and digital X-rays for precise, comfortable diagnoses.</p>
+              </div>
+            </div>
+            <div class="why-feature" data-animate="fade-up" data-delay="200">
+              <div class="why-icon"><i class="fas fa-tags"></i></div>
+              <div class="why-text">
+                <h4>Affordable Treatment</h4>
+                <p>Flexible payment plans and insurance-friendly pricing so quality care fits every budget.</p>
+              </div>
+            </div>
+            <div class="why-feature" data-animate="fade-up" data-delay="300">
+              <div class="why-icon"><i class="fas fa-face-smile"></i></div>
+              <div class="why-text">
+                <h4>Friendly Staff</h4>
+                <p>Our warm, empathetic team ensures every visit feels comfortable and anxiety-free.</p>
+              </div>
+            </div>
+            <div class="why-feature" data-animate="fade-up" data-delay="400">
+              <div class="why-icon"><i class="fas fa-bell-concierge"></i></div>
+              <div class="why-text">
+                <h4>Emergency Dental Care</h4>
+                <p>Same-day emergency slots available. We're here when you need us most.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Visual card -->
+        <div class="why-visual" data-animate="fade-left">
+          <div class="why-card-big">
+            <div class="why-card-icon"><i class="fas fa-award"></i></div>
+            <h3>Award-Winning Dental Practice</h3>
+            <p>Recognized as the region's top dental clinic by the Health Excellence Board for 5 consecutive years.</p>
+            <div class="why-rating">
+              <div class="stars">
+                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                <i class="fas fa-star"></i><i class="fas fa-star"></i>
+              </div>
+              <span>5.0 / 5.0 — 2,500+ Reviews</span>
+            </div>
+          </div>
+          <div class="why-mini-cards">
+            <div class="why-mini-card">
+              <i class="fas fa-clock"></i>
+              <span>Open 7 Days a Week</span>
+            </div>
+            <div class="why-mini-card">
+              <i class="fas fa-hospital"></i>
+              <span>State-of-the-Art Facility</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TEAM SECTION ===== -->
+  <section id="team" class="section team">
+    <div class="container">
+      <div class="section-header" data-animate="fade-up">
+        <div class="section-tag">Meet the Experts</div>
+        <h2 class="section-title">Our <span class="text-accent">Dental Team</span></h2>
+        <p class="section-subtitle">Dedicated professionals passionate about your smile and overall wellbeing.</p>
+      </div>
+
+      <div class="team-grid">
+        <!-- Doctor 1 -->
+        <div class="doctor-card" data-animate="fade-up" data-delay="0">
+          <div class="doctor-img-wrap">
+            <img src="doctor-1.png" alt="Dr. James Carter – Lead Dentist" class="doctor-img" />
+            <div class="doctor-overlay">
+              <div class="doctor-socials">
+                <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+              </div>
+            </div>
+          </div>
+          <div class="doctor-info">
+            <h3>Dr. James Carter</h3>
+            <span class="doctor-spec">Lead Dentist & Oral Surgeon</span>
+            <p class="doctor-bio">With 18 years of expertise in complex oral surgeries and dental implants, Dr. Carter leads our clinical team with precision and compassion.</p>
+            <div class="doctor-tags">
+              <span>Implants</span>
+              <span>Oral Surgery</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Doctor 2 -->
+        <div class="doctor-card" data-animate="fade-up" data-delay="150">
+          <div class="doctor-img-wrap">
+            <img src="doctor-2.png" alt="Dr. Aisha Rahman – Cosmetic Dentist" class="doctor-img" />
+            <div class="doctor-overlay">
+              <div class="doctor-socials">
+                <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+              </div>
+            </div>
+          </div>
+          <div class="doctor-info">
+            <h3>Dr. Aisha Rahman</h3>
+            <span class="doctor-spec">Cosmetic Dentist & Smile Designer</span>
+            <p class="doctor-bio">Dr. Rahman specializes in aesthetic dental treatments, helping patients achieve the smile they've always dreamed of with artistry and care.</p>
+            <div class="doctor-tags">
+              <span>Veneers</span>
+              <span>Whitening</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Doctor 3 -->
+        <div class="doctor-card" data-animate="fade-up" data-delay="300">
+          <div class="doctor-img-wrap">
+            <img src="doctor-3.png" alt="Dr. Liam Torres – Orthodontist" class="doctor-img" />
+            <div class="doctor-overlay">
+              <div class="doctor-socials">
+                <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+              </div>
+            </div>
+          </div>
+          <div class="doctor-info">
+            <h3>Dr. Liam Torres</h3>
+            <span class="doctor-spec">Orthodontist & Invisalign Specialist</span>
+            <p class="doctor-bio">Dr. Torres brings a modern approach to teeth straightening, offering clear aligners and traditional braces tailored to each patient's lifestyle.</p>
+            <div class="doctor-tags">
+              <span>Braces</span>
+              <span>Invisalign</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TESTIMONIALS SECTION ===== -->
+  <section id="testimonials" class="section testimonials">
+    <div class="container">
+      <div class="section-header" data-animate="fade-up">
+        <div class="section-tag">Patient Stories</div>
+        <h2 class="section-title">What Our <span class="text-accent">Patients Say</span></h2>
+        <p class="section-subtitle">Real experiences from real people who trust us with their smiles.</p>
+      </div>
+
+      <div class="testimonial-slider-wrapper" data-animate="fade-up">
+        <div class="testimonial-slider" id="testimonial-slider">
+
+          <!-- Testimonial 1 -->
+          <div class="testimonial-slide">
+            <div class="testimonial-card">
+              <div class="testimonial-quote"><i class="fas fa-quote-left"></i></div>
+              <p class="testimonial-text">
+                "I was terrified of dentists my entire life. The BrightSmile team changed everything. From my first call to the final treatment, every step felt warm, professional, and completely pain-free. My new smile has given me so much confidence!"
+              </p>
+              <div class="testimonial-stars">
+                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                <i class="fas fa-star"></i><i class="fas fa-star"></i>
+              </div>
+              <div class="testimonial-author">
+                <div class="author-avatar">S</div>
+                <div class="author-info">
+                  <h4>Sarah Johnson</h4>
+                  <span>Dental Implants Patient</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Testimonial 2 -->
+          <div class="testimonial-slide">
+            <div class="testimonial-card">
+              <div class="testimonial-quote"><i class="fas fa-quote-left"></i></div>
+              <p class="testimonial-text">
+                "Dr. Carter performed my root canal and I genuinely felt NO pain. The team explained every step and made me feel at ease throughout. The clinic is spotlessly clean and modern. I wouldn't go anywhere else for dental care!"
+              </p>
+              <div class="testimonial-stars">
+                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                <i class="fas fa-star"></i><i class="fas fa-star"></i>
+              </div>
+              <div class="testimonial-author">
+                <div class="author-avatar">M</div>
+                <div class="author-info">
+                  <h4>Michael Chen</h4>
+                  <span>Root Canal Treatment Patient</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Testimonial 3 -->
+          <div class="testimonial-slide">
+            <div class="testimonial-card">
+              <div class="testimonial-quote"><i class="fas fa-quote-left"></i></div>
+              <p class="testimonial-text">
+                "Dr. Rahman designed my smile makeover and the results are simply stunning. I cried when I saw my before-and-after photos! The entire staff is incredibly professional yet warm. BrightSmile deserves every 5-star review."
+              </p>
+              <div class="testimonial-stars">
+                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                <i class="fas fa-star"></i><i class="fas fa-star"></i>
+              </div>
+              <div class="testimonial-author">
+                <div class="author-avatar">E</div>
+                <div class="author-info">
+                  <h4>Emily Rodriguez</h4>
+                  <span>Cosmetic Dentistry Patient</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Testimonial 4 -->
+          <div class="testimonial-slide">
+            <div class="testimonial-card">
+              <div class="testimonial-quote"><i class="fas fa-quote-left"></i></div>
+              <p class="testimonial-text">
+                "My son had braces treatment with Dr. Torres for 18 months. The entire team was amazing with him — patient, encouraging, and always professional. His teeth are perfectly straight now. Highly recommend BrightSmile to every family!"
+              </p>
+              <div class="testimonial-stars">
+                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                <i class="fas fa-star"></i><i class="fas fa-star"></i>
+              </div>
+              <div class="testimonial-author">
+                <div class="author-avatar">P</div>
+                <div class="author-info">
+                  <h4>Patricia Williams</h4>
+                  <span>Orthodontics Patient's Parent</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div><!-- /testimonial-slider -->
+
+        <!-- Slider Controls -->
+        <div class="slider-controls">
+          <button class="slider-btn" id="prev-btn" aria-label="Previous testimonial">
+            <i class="fas fa-chevron-left"></i>
+          </button>
+          <div class="slider-dots" id="slider-dots"></div>
+          <button class="slider-btn" id="next-btn" aria-label="Next testimonial">
+            <i class="fas fa-chevron-right"></i>
+          </button>
+        </div>
+      </div><!-- /slider-wrapper -->
+    </div>
+  </section>
+
+  <!-- ===== APPOINTMENT SECTION ===== -->
+  <section id="appointment" class="section appointment">
+    <div class="container">
+      <div class="appointment-grid">
+        <!-- Left Info -->
+        <div class="appointment-info" data-animate="fade-right">
+          <div class="section-tag">Get Started</div>
+          <h2 class="section-title">Book Your <span class="text-accent">Appointment</span></h2>
+          <p>Take the first step toward a healthier, brighter smile. Fill in the form and we'll confirm your appointment within 24 hours.</p>
+
+          <div class="appointment-contact-items">
+            <div class="appt-item">
+              <i class="fas fa-phone"></i>
+              <div>
+                <strong>Call Us</strong>
+                <span>+1 (555) 234-5678</span>
+              </div>
+            </div>
+            <div class="appt-item">
+              <i class="fas fa-envelope"></i>
+              <div>
+                <strong>Email Us</strong>
+                <span>info@brightsmile.com</span>
+              </div>
+            </div>
+            <div class="appt-item">
+              <i class="fas fa-clock"></i>
+              <div>
+                <strong>Working Hours</strong>
+                <span>Mon – Sat: 8:00 AM – 7:00 PM</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Appointment Form -->
+        <div class="appointment-form-wrap" data-animate="fade-left">
+          <form class="appointment-form" id="appointment-form" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="patient-name">Full Name <span class="required">*</span></label>
+                <input type="text" id="patient-name" name="name" placeholder="e.g. John Smith" autocomplete="name" />
+                <span class="form-error" id="error-name"></span>
+              </div>
+              <div class="form-group">
+                <label for="patient-phone">Phone Number <span class="required">*</span></label>
+                <input type="tel" id="patient-phone" name="phone" placeholder="+1 (555) 000-0000" autocomplete="tel" />
+                <span class="form-error" id="error-phone"></span>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="patient-email">Email Address <span class="required">*</span></label>
+              <input type="email" id="patient-email" name="email" placeholder="you@example.com" autocomplete="email" />
+              <span class="form-error" id="error-email"></span>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="patient-service">Select Service <span class="required">*</span></label>
+                <select id="patient-service" name="service">
+                  <option value="">-- Choose a Service --</option>
+                  <option value="teeth-cleaning">Teeth Cleaning</option>
+                  <option value="dental-implants">Dental Implants</option>
+                  <option value="cosmetic-dentistry">Cosmetic Dentistry</option>
+                  <option value="root-canal">Root Canal Treatment</option>
+                  <option value="teeth-whitening">Teeth Whitening</option>
+                  <option value="orthodontics">Orthodontics</option>
+                  <option value="emergency">Emergency Care</option>
+                </select>
+                <span class="form-error" id="error-service"></span>
+              </div>
+              <div class="form-group">
+                <label for="patient-date">Preferred Date <span class="required">*</span></label>
+                <input type="date" id="patient-date" name="date" />
+                <span class="form-error" id="error-date"></span>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="patient-message">Message (Optional)</label>
+              <textarea id="patient-message" name="message" rows="4" placeholder="Describe your concern or any additional details..."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full" id="submit-btn">
+              <i class="fas fa-paper-plane"></i>
+              Request Appointment
+            </button>
+
+            <!-- Success Message -->
+            <div class="form-success" id="form-success">
+              <i class="fas fa-circle-check"></i>
+              <strong>Appointment Request Sent!</strong>
+              <p>Thank you! We'll confirm your appointment within 24 hours.</p>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== GALLERY SECTION ===== -->
+  <section id="gallery" class="section gallery">
+    <div class="container">
+      <div class="section-header" data-animate="fade-up">
+        <div class="section-tag">Our Clinic</div>
+        <h2 class="section-title">Clinic <span class="text-accent">Gallery</span></h2>
+        <p class="section-subtitle">Step inside our state-of-the-art facility designed for your comfort and care.</p>
+      </div>
+
+      <div class="gallery-grid" data-animate="fade-up">
+        <div class="gallery-item gallery-large">
+          <img src="gallery-1.png" alt="Modern Dental Treatment Room" />
+          <div class="gallery-caption">Treatment Room</div>
+        </div>
+        <div class="gallery-item">
+          <img src="gallery-2.png" alt="Welcoming Reception Area" />
+          <div class="gallery-caption">Reception Area</div>
+        </div>
+        <div class="gallery-item">
+          <img src="gallery-3.png" alt="Patient Dental Care" />
+          <div class="gallery-caption">Patient Care</div>
+        </div>
+        <div class="gallery-item gallery-wide">
+          <img src="hero-bg.png" alt="Clinic Overview" />
+          <div class="gallery-caption">Our Clinic Overview</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT SECTION ===== -->
+  <section id="contact" class="section contact">
+    <div class="container">
+      <div class="section-header" data-animate="fade-up">
+        <div class="section-tag">Find Us</div>
+        <h2 class="section-title">Get In <span class="text-accent">Touch</span></h2>
+        <p class="section-subtitle">We're always happy to hear from you. Visit us or reach out anytime.</p>
+      </div>
+
+      <div class="contact-grid">
+        <!-- Contact Info -->
+        <div class="contact-info-col" data-animate="fade-right">
+          <div class="contact-card">
+            <div class="contact-icon"><i class="fas fa-location-dot"></i></div>
+            <h4>Our Address</h4>
+            <p>123 Smile Avenue, Suite 400<br />New York, NY 10001, USA</p>
+          </div>
+          <div class="contact-card">
+            <div class="contact-icon"><i class="fas fa-phone-volume"></i></div>
+            <h4>Call Us</h4>
+            <p><a href="tel:+15552345678">+1 (555) 234-5678</a><br />
+            <a href="tel:+15559876543">+1 (555) 987-6543</a> (Emergency)</p>
+          </div>
+          <div class="contact-card">
+            <div class="contact-icon"><i class="fas fa-envelope-open-text"></i></div>
+            <h4>Email Us</h4>
+            <p><a href="mailto:info@brightsmile.com">info@brightsmile.com</a><br />
+            <a href="mailto:appointments@brightsmile.com">appointments@brightsmile.com</a></p>
+          </div>
+          <div class="contact-card">
+            <div class="contact-icon"><i class="fas fa-clock"></i></div>
+            <h4>Working Hours</h4>
+            <p>Monday – Friday: 8:00 AM – 7:00 PM<br />
+            Saturday: 9:00 AM – 5:00 PM<br />
+            Sunday: Emergency Only</p>
+          </div>
+        </div>
+
+        <!-- Map -->
+        <div class="contact-map-col" data-animate="fade-left">
+          <div class="map-wrapper">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.9663095918305!2d-74.00425878459418!3d40.74076307932766!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c259bf5c1654f3%3A0xc80f9cfce5383d5d!2sNew%20York%2C%20NY!5e0!3m2!1sen!2sus!4v1614891123456!5m2!1sen!2sus"
+              width="100%"
+              height="100%"
+              style="border:0;"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              title="BrightSmile Dental Clinic Location Map"
+            ></iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="container footer-grid">
+        <!-- Brand -->
+        <div class="footer-brand">
+          <a href="#home" class="nav-logo footer-logo">
+            <span class="logo-icon">🦷</span>
+            <span class="logo-text">Bright<span class="logo-accent">Smile</span></span>
+          </a>
+          <p class="footer-tagline">Caring for your smile with expertise, compassion, and cutting-edge technology since 2009.</p>
+          <div class="footer-socials">
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="footer-col">
+          <h4 class="footer-heading">Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#team">Our Doctors</a></li>
+            <li><a href="#testimonials">Patient Reviews</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Services -->
+        <div class="footer-col">
+          <h4 class="footer-heading">Our Services</h4>
+          <ul class="footer-links">
+            <li><a href="#services">Teeth Cleaning</a></li>
+            <li><a href="#services">Dental Implants</a></li>
+            <li><a href="#services">Cosmetic Dentistry</a></li>
+            <li><a href="#services">Root Canal</a></li>
+            <li><a href="#services">Teeth Whitening</a></li>
+            <li><a href="#services">Orthodontics</a></li>
+          </ul>
+        </div>
+
+        <!-- Newsletter/CTA -->
+        <div class="footer-col">
+          <h4 class="footer-heading">Stay Connected</h4>
+          <p style="color:#a0aec0; font-size:0.9rem; margin-bottom:1rem;">Subscribe to our newsletter for dental health tips and clinic updates.</p>
+          <div class="footer-newsletter">
+            <input type="email" placeholder="Your email address" aria-label="Newsletter email" />
+            <button type="button" aria-label="Subscribe"><i class="fas fa-paper-plane"></i></button>
+          </div>
+          <div class="footer-emergency">
+            <i class="fas fa-phone-volume emergency-pulse"></i>
+            <div>
+              <strong>24/7 Emergency</strong>
+              <span>+1 (555) 987-6543</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer Bottom -->
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>&copy; 2025 BrightSmile Dental Clinic. All rights reserved.</p>
+        <div class="footer-bottom-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Sitemap</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button id="back-to-top" aria-label="Back to top">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <!-- Main JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
